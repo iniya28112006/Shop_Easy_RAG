@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Runtime generated FAISS / uploaded docs (keep sample policies if tracked, or ignore index)
+shopeasy-rag-chatbot/backend/data/faiss_index/*.faiss
+shopeasy-rag-chatbot/backend/data/faiss_index/metadata.json
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.vite/
+*.local
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

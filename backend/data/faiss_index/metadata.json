@@ -1,0 +1,404 @@
+{
+  "dimension": 384,
+  "documents": {
+    "452e1aa7-d83d-4105-89eb-6f532bc4c4e8": {
+      "document_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8",
+      "filename": "01_Refund_Policy.pdf",
+      "file_type": "pdf",
+      "file_size_bytes": 2716,
+      "file_hash": "7c3dde0dd44c1385824f05a8ea4042f1119ee5e12b06cd67a83f3452ec894f28",
+      "chunk_count": 5,
+      "status": "indexed",
+      "uploaded_at": "2026-12-12T03:50:34.149886+00:00",
+      "is_sample": true,
+      "sections_or_pages": [
+        "Page 1",
+        "Page 1 (1. Refund Eligibility and Refund Period)",
+        "Page 1 (2. Refund Processing Timeline)",
+        "Page 2 (3. Cash on Delivery (COD) Refunds)",
+        "Page 2 (4. Partial Refunds and Non-Refundable Items)"
+      ]
+    },
+    "fc2d8703-3d20-41b0-985e-29fe94e05c2d": {
+      "document_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d",
+      "filename": "02_Return_and_Replacement_Policy.docx",
+      "file_type": "docx",
+      "file_size_bytes": 37380,
+      "file_hash": "9ef7e6082f8db86224d2ba076ccb8504507ba4864b49d0b026f09970e27cd4e5",
+      "chunk_count": 5,
+      "status": "indexed",
+      "uploaded_at": "2026-12-12T03:50:34.224680+00:00",
+      "is_sample": true,
+      "sections_or_pages": [
+        "Section: General Policy",
+        "Section: 1. General Return Window",
+        "Section: 2. Damaged, Defective, or Incorrect Products",
+        "Section: 3. Return Condition Requirements",
+        "Section: 4. Non-Returnable Categories"
+      ]
+    },
+    "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7": {
+      "document_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7",
+      "filename": "03_Delivery_and_Shipping_Policy.pdf",
+      "file_type": "pdf",
+      "file_size_bytes": 2558,
+      "file_hash": "462c92dc375ba9c07f5cf6b3ace6684a9d437bc7a7049ab0cf52754dc30402e2",
+      "chunk_count": 5,
+      "status": "indexed",
+      "uploaded_at": "2026-12-12T03:50:34.271575+00:00",
+      "is_sample": true,
+      "sections_or_pages": [
+        "Page 1",
+        "Page 1 (1. Standard and Express Delivery Timelines)",
+        "Page 1 (2. Shipping Charges)",
+        "Page 2 (3. Order Processing and Tracking)",
+        "Page 2 (4. Failed Delivery Attempts and Address Changes)"
+      ]
+    },
+    "20b63679-c675-4dc9-bd98-fe20de94eaaf": {
+      "document_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf",
+      "filename": "04_Order_Cancellation_Policy.txt",
+      "file_type": "txt",
+      "file_size_bytes": 1760,
+      "file_hash": "5ccfbe7d10a9846b23c3b4bf0748d22c19c7e04df7c817c523e3bff109e6a106",
+      "chunk_count": 6,
+      "status": "indexed",
+      "uploaded_at": "2026-12-12T03:50:34.336298+00:00",
+      "is_sample": true,
+      "sections_or_pages": [
+        "Section: ShopEasy Order Cancellation Policy (Demonstration Policy)",
+        "Section: 1. Cancellation Window and Eligibility",
+        "Section: 2. Orders Already Shipped",
+        "Section: 3. Cancellation Fees",
+        "Section: 4. Refunds for Cancelled Prepaid Orders",
+        "Section: 5. Seller or System Cancellations"
+      ]
+    },
+    "3ad56217-f113-4741-a977-5a790cef7ee0": {
+      "document_id": "3ad56217-f113-4741-a977-5a790cef7ee0",
+      "filename": "05_Warranty_Policy.docx",
+      "file_type": "docx",
+      "file_size_bytes": 37373,
+      "file_hash": "af3c9bdbcf7aa62d0f2e51954fc944fb91eef16f48eaf8aa9cb8a0a8a9d874b1",
+      "chunk_count": 5,
+      "status": "indexed",
+      "uploaded_at": "2026-12-12T03:50:34.396934+00:00",
+      "is_sample": true,
+      "sections_or_pages": [
+        "Section: General Policy",
+        "Section: 1. Standard Warranty Period",
+        "Section: 2. What the Warranty Covers",
+        "Section: 3. Warranty Exclusions",
+        "Section: 4. How to Claim Warranty Service"
+      ]
+    },
+    "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308": {
+      "document_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308",
+      "filename": "06_Payment_and_Transaction_Policy.txt",
+      "file_type": "txt",
+      "file_size_bytes": 1929,
+      "file_hash": "aed4a6fb91ecea1c5d5896bc3fa55a3b61c9b54df469709a140e12c80960fb19",
+      "chunk_count": 6,
+      "status": "indexed",
+      "uploaded_at": "2026-12-12T03:50:34.469248+00:00",
+      "is_sample": true,
+      "sections_or_pages": [
+        "Section: ShopEasy Payment and Transaction Policy (Demonstration Policy)",
+        "Section: 1. Accepted Payment Methods",
+        "Section: 2. What to Do If Your Payment Fails",
+        "Section: 3. Pending Payments and Order Hold",
+        "Section: 4. Payment Security and Fraud Protection"
+      ]
+    }
+  },
+  "chunks": [
+    {
+      "chunk_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8::chunk_0",
+      "document_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8",
+      "document_name": "01_Refund_Policy.pdf",
+      "file_type": "pdf",
+      "chunk_index": 0,
+      "section_or_page": "Page 1",
+      "text": "ShopEasy Refund Policy (Demonstration Policy) DEMONSTRATION POLICY: This is a sample demonstration policy created for testing the ShopEasy RAG Chatbot, not an actual company policy."
+    },
+    {
+      "chunk_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8::chunk_1",
+      "document_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8",
+      "document_name": "01_Refund_Policy.pdf",
+      "file_type": "pdf",
+      "chunk_index": 1,
+      "section_or_page": "Page 1 (1. Refund Eligibility and Refund Period)",
+      "text": "1. Refund Eligibility and Refund Period\nShopEasy offers a 30-day refund period from the date of delivery for most physical products, and a 15-day refund period for consumer electronics, smartphones, and home appliances. To be eligible for a refund, the item must be returned in unused condition with original packaging, price tags, manuals, and all included accessories."
+    },
+    {
+      "chunk_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8::chunk_2",
+      "document_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8",
+      "document_name": "01_Refund_Policy.pdf",
+      "file_type": "pdf",
+      "chunk_index": 2,
+      "section_or_page": "Page 1 (2. Refund Processing Timeline)",
+      "text": "2. Refund Processing Timeline\nOnce a returned item passes our warehouse quality inspection, refunds are processed within 5 to 7 business days to the customer's original payment method (credit card, debit card, UPI, or net banking). Customers who choose ShopEasy Wallet credit receive their refund within 24 to 48 hours of inspection approval."
+    },
+    {
+      "chunk_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8::chunk_3",
+      "document_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8",
+      "document_name": "01_Refund_Policy.pdf",
+      "file_type": "pdf",
+      "chunk_index": 3,
+      "section_or_page": "Page 2 (3. Cash on Delivery (COD) Refunds)",
+      "text": "3. Cash on Delivery (COD) Refunds\nFor orders paid via Cash on Delivery, refunds are issued either to the customer's ShopEasy Wallet within 24 hours or via NEFT/bank transfer to a verified bank account within 5 to 7 business days."
+    },
+    {
+      "chunk_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8::chunk_4",
+      "document_id": "452e1aa7-d83d-4105-89eb-6f532bc4c4e8",
+      "document_name": "01_Refund_Policy.pdf",
+      "file_type": "pdf",
+      "chunk_index": 4,
+      "section_or_page": "Page 2 (4. Partial Refunds and Non-Refundable Items)",
+      "text": "4. Partial Refunds and Non-Refundable Items\nPartial refunds may be granted if a returned item shows signs of minor use or is missing non-essential packaging. The following items are non-refundable unless received damaged or defective: perishable groceries, opened personal hygiene products, digital gift cards, downloadable software licenses, and customized or engraved items."
+    },
+    {
+      "chunk_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d::chunk_0",
+      "document_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d",
+      "document_name": "02_Return_and_Replacement_Policy.docx",
+      "file_type": "docx",
+      "chunk_index": 0,
+      "section_or_page": "Section: General Policy",
+      "text": "ShopEasy Return and Replacement Policy (Demonstration Policy)\nDEMONSTRATION POLICY: This is a sample demonstration policy created for testing the ShopEasy RAG Chatbot, not an actual company policy."
+    },
+    {
+      "chunk_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d::chunk_1",
+      "document_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d",
+      "document_name": "02_Return_and_Replacement_Policy.docx",
+      "file_type": "docx",
+      "chunk_index": 1,
+      "section_or_page": "Section: 1. General Return Window",
+      "text": "1. General Return Window\nCustomers may initiate a return or replacement request within 30 days of delivery for fashion, home goods, and books, and within 15 days of delivery for electronics and small appliances."
+    },
+    {
+      "chunk_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d::chunk_2",
+      "document_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d",
+      "document_name": "02_Return_and_Replacement_Policy.docx",
+      "file_type": "docx",
+      "chunk_index": 2,
+      "section_or_page": "Section: 2. Damaged, Defective, or Incorrect Products",
+      "text": "2. Damaged, Defective, or Incorrect Products\nYes, customers can return a damaged, defective, or incorrect product. If your order arrives damaged in transit, physically broken, or missing parts, you must report the issue within 48 hours of delivery through the 'My Orders' portal and upload clear photos of the damaged item and shipping label.\nShopEasy provides free reverse pickup for all verified damaged or defective items and offers either a free replacement or a 100% full refund, including any original shipping charges."
+    },
+    {
+      "chunk_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d::chunk_3",
+      "document_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d",
+      "document_name": "02_Return_and_Replacement_Policy.docx",
+      "file_type": "docx",
+      "chunk_index": 3,
+      "section_or_page": "Section: 3. Return Condition Requirements",
+      "text": "3. Return Condition Requirements\nFor non-damaged voluntary returns (such as size mismatch or change of mind), the product must be unused, unwashed, free of scratches, and packed in its original brand box with all accessories, warranty cards, and serial-number barcodes intact."
+    },
+    {
+      "chunk_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d::chunk_4",
+      "document_id": "fc2d8703-3d20-41b0-985e-29fe94e05c2d",
+      "document_name": "02_Return_and_Replacement_Policy.docx",
+      "file_type": "docx",
+      "chunk_index": 4,
+      "section_or_page": "Section: 4. Non-Returnable Categories",
+      "text": "4. Non-Returnable Categories\nInnerwear, cosmetics once unsealed, perishable food items, and custom-tailored items cannot be returned unless they arrive damaged or wrong."
+    },
+    {
+      "chunk_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7::chunk_0",
+      "document_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7",
+      "document_name": "03_Delivery_and_Shipping_Policy.pdf",
+      "file_type": "pdf",
+      "chunk_index": 0,
+      "section_or_page": "Page 1",
+      "text": "ShopEasy Delivery and Shipping Policy (Demonstration Policy) DEMONSTRATION POLICY: This is a sample demonstration policy created for testing the ShopEasy RAG Chatbot, not an actual company policy."
+    },
+    {
+      "chunk_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7::chunk_1",
+      "document_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7",
+      "document_name": "03_Delivery_and_Shipping_Policy.pdf",
+      "file_type": "pdf",
+      "chunk_index": 1,
+      "section_or_page": "Page 1 (1. Standard and Express Delivery Timelines)",
+      "text": "1. Standard and Express Delivery Timelines\nStandard Delivery takes 3 to 5 business days across all serviceable domestic pin codes. Express Delivery takes 1 to 2 business days in major metropolitan cities. Same-Day Delivery is available for eligible items ordered before 12:00 PM local time in select metro zones."
+    },
+    {
+      "chunk_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7::chunk_2",
+      "document_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7",
+      "document_name": "03_Delivery_and_Shipping_Policy.pdf",
+      "file_type": "pdf",
+      "chunk_index": 2,
+      "section_or_page": "Page 1 (2. Shipping Charges)",
+      "text": "2. Shipping Charges\nStandard Delivery is free on orders of $35 or more. For orders under $35, a flat Standard Shipping fee of $4.99 applies. Express Delivery costs $9.99 per order, and Same-Day Delivery costs $14.99 per order."
+    },
+    {
+      "chunk_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7::chunk_3",
+      "document_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7",
+      "document_name": "03_Delivery_and_Shipping_Policy.pdf",
+      "file_type": "pdf",
+      "chunk_index": 3,
+      "section_or_page": "Page 2 (3. Order Processing and Tracking)",
+      "text": "3. Order Processing and Tracking\nIn-stock orders are dispatched within 24 hours (excluding Sundays and public holidays). Once shipped, customers receive a tracking link via email and SMS."
+    },
+    {
+      "chunk_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7::chunk_4",
+      "document_id": "85cc0a0c-4d67-4d86-b67c-5a2d5b5e54f7",
+      "document_name": "03_Delivery_and_Shipping_Policy.pdf",
+      "file_type": "pdf",
+      "chunk_index": 4,
+      "section_or_page": "Page 2 (4. Failed Delivery Attempts and Address Changes)",
+      "text": "4. Failed Delivery Attempts and Address Changes\nOur courier partner makes up to 3 delivery attempts over consecutive business days. If all 3 attempts fail because the recipient is unavailable, the package is returned to our warehouse and a refund is initiated for prepaid orders. Delivery addresses can only be modified before the order status changes to 'Shipped'."
+    },
+    {
+      "chunk_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf::chunk_0",
+      "document_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf",
+      "document_name": "04_Order_Cancellation_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 0,
+      "section_or_page": "Section: ShopEasy Order Cancellation Policy (Demonstration Policy)",
+      "text": "ShopEasy Order Cancellation Policy (Demonstration Policy)\n\nNotice: This is a demonstration policy document created solely for testing and evaluating the ShopEasy Customer Support RAG Chatbot. It is not an actual legal or commercial policy."
+    },
+    {
+      "chunk_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf::chunk_1",
+      "document_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf",
+      "document_name": "04_Order_Cancellation_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 1,
+      "section_or_page": "Section: 1. Cancellation Window and Eligibility",
+      "text": "1. Cancellation Window and Eligibility\nCustomers can cancel an order directly from the \"My Orders\" section in their ShopEasy account before the order moves to the \"Packed\" or \"Shipped\" stage.\n- Instant self-service cancellation is available within 2 hours of placing the order, provided warehouse packing has not started.\n- Custom-made, personalized, or perishable grocery items can only be cancelled within 30 minutes of order placement."
+    },
+    {
+      "chunk_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf::chunk_2",
+      "document_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf",
+      "document_name": "04_Order_Cancellation_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 2,
+      "section_or_page": "Section: 2. Orders Already Shipped",
+      "text": "2. Orders Already Shipped\nOnce an order has been marked as \"Shipped\" and handed over to the carrier, it can no longer be cancelled through the website or app.\n- If a shipped order is no longer needed, customers may decline the package at the doorstep during delivery or submit a return request after delivery under the Return and Replacement Policy."
+    },
+    {
+      "chunk_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf::chunk_3",
+      "document_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf",
+      "document_name": "04_Order_Cancellation_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 3,
+      "section_or_page": "Section: 3. Cancellation Fees",
+      "text": "3. Cancellation Fees\nShopEasy does not charge any cancellation fee for orders cancelled before shipment."
+    },
+    {
+      "chunk_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf::chunk_4",
+      "document_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf",
+      "document_name": "04_Order_Cancellation_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 4,
+      "section_or_page": "Section: 4. Refunds for Cancelled Prepaid Orders",
+      "text": "4. Refunds for Cancelled Prepaid Orders\nWhen a prepaid order is cancelled before shipment:\n- Refunds to ShopEasy Wallet are credited within 24 hours.\n- Refunds to credit cards, debit cards, UPI, or net banking are initiated immediately and typically reflect in the customer's account within 3 to 5 business days, depending on the bank."
+    },
+    {
+      "chunk_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf::chunk_5",
+      "document_id": "20b63679-c675-4dc9-bd98-fe20de94eaaf",
+      "document_name": "04_Order_Cancellation_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 5,
+      "section_or_page": "Section: 5. Seller or System Cancellations",
+      "text": "5. Seller or System Cancellations\nShopEasy may cancel an order if an item becomes out of stock, fails quality inspection, or if payment authorization fails. In such cases, customers receive an email/SMS notification and a 100% full refund within 3 to 5 business days."
+    },
+    {
+      "chunk_id": "3ad56217-f113-4741-a977-5a790cef7ee0::chunk_0",
+      "document_id": "3ad56217-f113-4741-a977-5a790cef7ee0",
+      "document_name": "05_Warranty_Policy.docx",
+      "file_type": "docx",
+      "chunk_index": 0,
+      "section_or_page": "Section: General Policy",
+      "text": "ShopEasy Warranty Policy (Demonstration Policy)\nDEMONSTRATION POLICY: This is a sample demonstration policy created for testing the ShopEasy RAG Chatbot, not an actual company policy."
+    },
+    {
+      "chunk_id": "3ad56217-f113-4741-a977-5a790cef7ee0::chunk_1",
+      "document_id": "3ad56217-f113-4741-a977-5a790cef7ee0",
+      "document_name": "05_Warranty_Policy.docx",
+      "file_type": "docx",
+      "chunk_index": 1,
+      "section_or_page": "Section: 1. Standard Warranty Period",
+      "text": "1. Standard Warranty Period\nElectronics, laptops, smartphones, and home appliances sold by ShopEasy carry a standard 1-year (12-month) limited warranty from the date of delivery. Electronic accessories, chargers, cables, and wearables carry a 6-month limited warranty."
+    },
+    {
+      "chunk_id": "3ad56217-f113-4741-a977-5a790cef7ee0::chunk_2",
+      "document_id": "3ad56217-f113-4741-a977-5a790cef7ee0",
+      "document_name": "05_Warranty_Policy.docx",
+      "file_type": "docx",
+      "chunk_index": 2,
+      "section_or_page": "Section: 2. What the Warranty Covers",
+      "text": "2. What the Warranty Covers\nThe ShopEasy limited warranty covers manufacturing defects, internal hardware failures, and component malfunctions occurring under normal household use. Eligible products will be repaired free of charge, or replaced with an identical or equivalent model if repair is not feasible."
+    },
+    {
+      "chunk_id": "3ad56217-f113-4741-a977-5a790cef7ee0::chunk_3",
+      "document_id": "3ad56217-f113-4741-a977-5a790cef7ee0",
+      "document_name": "05_Warranty_Policy.docx",
+      "file_type": "docx",
+      "chunk_index": 3,
+      "section_or_page": "Section: 3. Warranty Exclusions",
+      "text": "3. Warranty Exclusions\nThe warranty does not cover physical breakage caused by drops or impact, liquid or water damage, damage from power surges, unauthorized third-party repairs, tampered serial numbers, normal wear and tear, or consumable parts such as batteries after 6 months."
+    },
+    {
+      "chunk_id": "3ad56217-f113-4741-a977-5a790cef7ee0::chunk_4",
+      "document_id": "3ad56217-f113-4741-a977-5a790cef7ee0",
+      "document_name": "05_Warranty_Policy.docx",
+      "file_type": "docx",
+      "chunk_index": 4,
+      "section_or_page": "Section: 4. How to Claim Warranty Service",
+      "text": "4. How to Claim Warranty Service\nTo file a warranty claim, visit 'My Orders' -> 'Request Warranty Support', upload your ShopEasy invoice and a brief description of the defect. Our support team validates warranty eligibility within 2 business days and schedules either an authorized service-center visit or doorstep pickup."
+    },
+    {
+      "chunk_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308::chunk_0",
+      "document_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308",
+      "document_name": "06_Payment_and_Transaction_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 0,
+      "section_or_page": "Section: ShopEasy Payment and Transaction Policy (Demonstration Policy)",
+      "text": "ShopEasy Payment and Transaction Policy (Demonstration Policy)\n\nNotice: This is a demonstration policy document created solely for testing and evaluating the ShopEasy Customer Support RAG Chatbot. It is not an actual legal or commercial policy."
+    },
+    {
+      "chunk_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308::chunk_1",
+      "document_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308",
+      "document_name": "06_Payment_and_Transaction_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 1,
+      "section_or_page": "Section: 1. Accepted Payment Methods",
+      "text": "1. Accepted Payment Methods\nShopEasy accepts the following payment methods at checkout:\n- Major Credit and Debit Cards (Visa, Mastercard, RuPay, American Express)\n- Unified Payments Interface (UPI) and QR payments\n- Net Banking across supported partner banks\n- ShopEasy Wallet and ShopEasy Gift Cards\n- Cash on Delivery (COD) for eligible orders up to $250"
+    },
+    {
+      "chunk_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308::chunk_2",
+      "document_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308",
+      "document_name": "06_Payment_and_Transaction_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 2,
+      "section_or_page": "Section: 2. What to Do If Your Payment Fails",
+      "text": "2.\nWhat to Do If Your Payment Fails\nIf a payment fails during checkout:\n1.\nCheck that your card, UPI PIN, CVV, or bank OTP was entered accurately and that international/online transactions are enabled on your card.\n2.\nWait 10 to 15 minutes before retrying if your bank's payment gateway is experiencing temporary downtime, or try an alternative payment method such as UPI or a different card.\n3.\nIf money was debited from your bank account despite a failed order confirmation, do not place a duplicate order immediately."
+    },
+    {
+      "chunk_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308::chunk_3",
+      "document_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308",
+      "document_name": "06_Payment_and_Transaction_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 3,
+      "section_or_page": "Section: 2. What to Do If Your Payment Fails",
+      "text": "your bank account despite a failed order confirmation, do not place a duplicate order immediately.\nFailed transactions are automatically reversed by the payment gateway and bank within 5 to 7 business days.\n4.\nIf the debited amount is not refunded after 7 business days, contact ShopEasy Customer Support with your Order Reference Number, transaction ID, and payment timestamp so our billing team can trace the settlement."
+    },
+    {
+      "chunk_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308::chunk_4",
+      "document_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308",
+      "document_name": "06_Payment_and_Transaction_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 4,
+      "section_or_page": "Section: 3. Pending Payments and Order Hold",
+      "text": "3. Pending Payments and Order Hold\nOrders with pending payment status are held for 30 minutes. If payment confirmation is not received within 30 minutes, the order is automatically cancelled and any temporary hold on funds is released."
+    },
+    {
+      "chunk_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308::chunk_5",
+      "document_id": "0bfbdd8a-0e4a-4b58-96b8-87aa3130a308",
+      "document_name": "06_Payment_and_Transaction_Policy.txt",
+      "file_type": "txt",
+      "chunk_index": 5,
+      "section_or_page": "Section: 4. Payment Security and Fraud Protection",
+      "text": "4. Payment Security and Fraud Protection\nAll online transactions on ShopEasy are encrypted using TLS 1.3 and processed through PCI-DSS Level 1 compliant payment gateways. ShopEasy never stores your raw CVV or banking passwords."
+    }
+  ]
+}

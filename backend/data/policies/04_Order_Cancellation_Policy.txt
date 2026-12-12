@@ -1,0 +1,23 @@
+# ShopEasy Order Cancellation Policy (Demonstration Policy)
+
+Notice: This is a demonstration policy document created solely for testing and evaluating the ShopEasy Customer Support RAG Chatbot. It is not an actual legal or commercial policy.
+
+## 1. Cancellation Window and Eligibility
+Customers can cancel an order directly from the "My Orders" section in their ShopEasy account before the order moves to the "Packed" or "Shipped" stage.
+- Instant self-service cancellation is available within 2 hours of placing the order, provided warehouse packing has not started.
+- Custom-made, personalized, or perishable grocery items can only be cancelled within 30 minutes of order placement.
+
+## 2. Orders Already Shipped
+Once an order has been marked as "Shipped" and handed over to the carrier, it can no longer be cancelled through the website or app.
+- If a shipped order is no longer needed, customers may decline the package at the doorstep during delivery or submit a return request after delivery under the Return and Replacement Policy.
+
+## 3. Cancellation Fees
+ShopEasy does not charge any cancellation fee for orders cancelled before shipment.
+
+## 4. Refunds for Cancelled Prepaid Orders
+When a prepaid order is cancelled before shipment:
+- Refunds to ShopEasy Wallet are credited within 24 hours.
+- Refunds to credit cards, debit cards, UPI, or net banking are initiated immediately and typically reflect in the customer's account within 3 to 5 business days, depending on the bank.
+
+## 5. Seller or System Cancellations
+ShopEasy may cancel an order if an item becomes out of stock, fails quality inspection, or if payment authorization fails. In such cases, customers receive an email/SMS notification and a 100% full refund within 3 to 5 business days.
